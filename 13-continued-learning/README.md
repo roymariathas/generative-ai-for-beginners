@@ -125,3 +125,7 @@ After completing this course, check out our [Generative AI Learning collection](
 🔗 [New skills in the age of AI by John Maeda](https://www.amazon.com/Designing-Human-Centric-Experiences-Artificial-Intelligence/dp/1484280873?wt.mc_id=github_S-1231_webpage_reactor)
 
 🔗  [Designing Human-Centric AI Experiences: Applied UX Design for Artificial Intelligence by Akshay Kpre](https://www.amazon.com/Designing-Human-Centric-Experiences-Artificial-Intelligence/dp/1484280873?WT.mc_id=academic-105485-koreyst)
+
+## AI and Clinical Reasoning
+
+🔗 [AI and Clinical Reasoning: A Comprehensive Resource Guide](./clinical-reasoning-resources.md) - Curated research, benchmarks, and frameworks at the intersection of AI and clinical reasoning, covering diagnostic AI systems (AMIE, DXplain, Isabel), evaluation benchmarks (MedR-Bench, HealthBench, MEDIQ), clinical studies on AI-physician collaboration, and educational implications.
